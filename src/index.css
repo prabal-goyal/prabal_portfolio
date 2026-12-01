@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #fdf5e8;
+  --color-ink: #2d2620;
+  /* Slightly darker than the original #8b7d6f so small text meets WCAG AA contrast. */
+  --color-muted: #75685b;
+  --color-body: #5c4f44;
+  --color-accent: #c2703d;
+  --color-accent-soft: #f0d9c4;
+  --color-chip: #f7eee0;
+  --color-line: #e6d9c5;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: #fff;
+}
+
+@theme {
+  --animate-fade-down: fade-down 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-fade-in-bar: fade-in 1s ease 0.3s both;
+  --animate-fade-in-late: fade-in 0.8s ease 1.2s both;
+}
+
+@keyframes fade-down {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
